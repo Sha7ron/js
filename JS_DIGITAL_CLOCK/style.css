@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Doto", sans-serif;
+    color: greenyellow;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #212121;
+    font-size: xx-large;
+}
+
+.container {
+    margin: 10px;
+    padding: 30px 50px;   /* removed fixed height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #4d4d4d;
+    border-radius: 5px;
+}
+
+.clock {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+#ampm {
+    font-size: 0.5em;
+    align-self: flex-end;
+    padding-bottom: 4px;
+}
+
+/* Blink animation on the colon */
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: 0; }
+}
+
+#\: {
+    animation: blink 1s step-start infinite;
+}
